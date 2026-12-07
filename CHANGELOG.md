@@ -4,7 +4,9 @@ All notable changes are documented in this file. The format follows [Keep a Chan
 
 ## [Unreleased]
 
-### Changed
+### Removed
+
+- Drop `macosX64`, `watchosX64`, `watchosArm32`, and `tvosX64`, which [Kotlin 2.5.0 no longer supports](https://kotlinlang.org/docs/whatsnew25.html#support-for-xcode-27-and-changes-to-native-target-support)
 
 ## [1.4.0] - 2026-09-23
 
